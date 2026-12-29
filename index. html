@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olamide sodiq Idris | Home</title>
+</head>
+<body>
+<header>
+<h1>Olamide sodiq Idris</h1>
+<p>Web Developer and Online Store Owner</p>
+</header>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<main>
+<section>
+<h2>About Me</h2>
+<p>I am learning web development and building Sky Tech, an online store for fashion products.</p>
+<img src="https://via.placeholder.com/300" alt="Portrait of Olamide Idris smiling">
+</section>
+<section>
+<h2>My Skills</h2>
+<table>
+<caption>My technical skills and level</caption>
+<thead>
+<tr><th scope="col">Skill</th><th scope="col">Level</th></tr>
+</thead>
+<tbody>
+<tr><td>HTML</td><td>Beginner</td></tr>
+<tr><td>CSS</td><td>Beginner</td></tr>
+<tr><td>GitHub</td><td>Intermediate</td></tr>
+</tbody>
+</table>
+</section>
+</main>
+<footer>
+<p>&copy; 2026 Olamide sodiq Idris</p>
+</footer>
+</body>
+</html>
